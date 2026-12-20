@@ -12,3 +12,7 @@ node_modules/
 
 .env*
 !.env.example
+
+out/
+
+docs/server.md
